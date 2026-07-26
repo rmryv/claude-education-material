@@ -1,0 +1,387 @@
+/* =========================================================
+   BrightPath Learning — 1st Grade English Mega Workbook
+   Shared print stylesheet
+   ========================================================= */
+
+@page {
+  size: Letter;
+  margin: 0;
+}
+
+:root {
+  --ink: #1f2937;
+  --ink-soft: #4b5563;
+  --line: #cbd5e1;
+  --paper: #ffffff;
+
+  --c-phonics: #2f6fed;
+  --c-phonics-bg: #eaf1ff;
+  --c-sight: #8b5cf6;
+  --c-sight-bg: #f3edff;
+  --c-grammar: #16a34a;
+  --c-grammar-bg: #e9f9ee;
+  --c-reading: #ea580c;
+  --c-reading-bg: #fff1e6;
+  --c-vocab: #0d9488;
+  --c-vocab-bg: #e6f7f5;
+  --c-writing: #db2777;
+  --c-writing-bg: #fdeaf3;
+  --c-answers: #475569;
+  --c-answers-bg: #eef1f5;
+  --c-cover: #1e293b;
+  --c-gold: #d4a017;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Liberation Sans", "DejaVu Sans", Arial, sans-serif;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+/* ---------- Page shell ---------- */
+
+.page {
+  width: 8.5in;
+  height: 11in;
+  padding: 0.5in 0.62in 0.42in 0.62in;
+  display: flex;
+  flex-direction: column;
+  break-after: page;
+  break-inside: avoid;
+  position: relative;
+  overflow: hidden;
+}
+
+.page:last-child { break-after: auto; }
+
+.page-band {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 0.16in;
+}
+
+/* ---------- Header ---------- */
+
+.ws-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  border-bottom: 3px solid var(--cat-color, var(--ink));
+  padding-bottom: 0.12in;
+  margin-bottom: 0.16in;
+}
+
+.ws-brand {
+  font-size: 9pt;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  font-weight: 700;
+}
+
+.ws-category-tag {
+  display: inline-block;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--cat-color, var(--ink));
+  background: var(--cat-bg, #eee);
+  border-radius: 3px;
+  padding: 2px 8px;
+  margin-top: 3px;
+}
+
+.ws-title-block { flex: 1; text-align: center; }
+
+.ws-title {
+  font-size: 17pt;
+  font-weight: 800;
+  color: var(--ink);
+  margin: 0;
+}
+
+.ws-subtitle {
+  font-size: 10pt;
+  color: var(--ink-soft);
+  margin-top: 2px;
+}
+
+.ws-nameline {
+  min-width: 2in;
+  text-align: right;
+  font-size: 9pt;
+  color: var(--ink-soft);
+  line-height: 2.05;
+}
+
+.ws-nameline .fill {
+  display: inline-block;
+  border-bottom: 1px solid var(--ink-soft);
+  min-width: 1.35in;
+  margin-left: 4px;
+}
+
+/* ---------- Instructions ---------- */
+
+.ws-instructions {
+  background: var(--cat-bg, #f5f5f5);
+  border-left: 4px solid var(--cat-color, var(--ink));
+  border-radius: 4px;
+  padding: 0.11in 0.16in;
+  font-size: 11pt;
+  font-weight: 600;
+  margin-bottom: 0.18in;
+}
+
+.ws-instructions .icon { margin-right: 6px; }
+
+/* ---------- Body ---------- */
+
+.ws-body {
+  flex: 1;
+  font-size: 12pt;
+  min-height: 0;
+}
+
+/* ---------- Footer ---------- */
+
+.ws-footer {
+  margin-top: auto;
+  padding-top: 0.1in;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 8pt;
+  color: var(--ink-soft);
+}
+
+.ws-footer .dot {
+  display: inline-block;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--cat-color, var(--ink));
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+/* ---------- Reusable widgets ---------- */
+
+.word-box {
+  display: inline-block;
+  font-size: 22pt;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: var(--cat-color, var(--ink));
+  border: 2px solid var(--cat-color, var(--ink));
+  border-radius: 8px;
+  padding: 0.08in 0.3in;
+  background: var(--cat-bg, #fff);
+}
+
+.trace-word {
+  font-size: 30pt;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #9ca3af;
+  -webkit-text-stroke: 1px #6b7280;
+  font-family: "Liberation Sans", sans-serif;
+}
+
+.write-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.22in;
+  margin-top: 0.1in;
+}
+
+.write-line {
+  border-bottom: 1.5px dashed var(--line);
+  height: 0.05in;
+}
+
+.grid {
+  display: grid;
+  gap: 0.14in;
+}
+.grid-2 { grid-template-columns: 1fr 1fr; }
+.grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+.grid-4 { grid-template-columns: 1fr 1fr 1fr 1fr; }
+
+.card {
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  padding: 0.14in;
+}
+
+.badge-list { list-style: none; margin: 0; padding: 0; }
+.badge-list li {
+  padding: 0.08in 0.1in;
+  border-bottom: 1px dotted var(--line);
+  font-size: 12pt;
+}
+.badge-list li:last-child { border-bottom: none; }
+
+.choice-row { display: flex; align-items: center; gap: 0.1in; margin: 0.08in 0; font-size: 12pt; }
+.choice-bubble {
+  width: 0.2in; height: 0.2in;
+  border: 1.5px solid var(--ink);
+  border-radius: 50%;
+  flex: none;
+  display: inline-block;
+}
+.letter-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0.22in; height: 0.22in;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  font-weight: 700;
+  font-size: 10pt;
+  margin-right: 0.08in;
+}
+
+.passage-box {
+  border: 1.5px solid var(--line);
+  border-radius: 8px;
+  padding: 0.16in 0.2in;
+  font-size: 12.5pt;
+  line-height: 1.55;
+  background: #fafafa;
+}
+
+.cut-box {
+  border: 2px dashed #9ca3af;
+  border-radius: 6px;
+  padding: 0.08in 0.14in;
+  font-size: 16pt;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.scissors { font-size: 10pt; color: #9ca3af; }
+
+.q-block { margin-bottom: 0.16in; }
+.q-num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 0.24in; height: 0.24in;
+  border-radius: 50%;
+  background: var(--cat-color, var(--ink));
+  color: #fff;
+  font-weight: 700;
+  font-size: 10pt;
+  margin-right: 0.08in;
+}
+.q-text { font-size: 12pt; font-weight: 600; }
+
+.blank {
+  display: inline-block;
+  border-bottom: 1.5px solid var(--ink);
+  min-width: 0.9in;
+  margin: 0 3px;
+}
+
+.two-col { display: flex; gap: 0.3in; }
+.two-col > div { flex: 1; }
+
+.small-note { font-size: 9.5pt; color: var(--ink-soft); font-style: italic; }
+
+/* ---------- Cover ---------- */
+
+.cover {
+  background: var(--c-cover);
+  color: #fff;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1in;
+}
+.cover .kicker {
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  font-size: 11pt;
+  color: var(--c-gold);
+  font-weight: 700;
+  margin-bottom: 0.3in;
+}
+.cover h1 {
+  font-size: 40pt;
+  line-height: 1.15;
+  margin: 0 0 0.25in 0;
+  font-weight: 800;
+}
+.cover .sub {
+  font-size: 15pt;
+  color: #cbd5e1;
+  margin-bottom: 0.5in;
+}
+.cover .pill-row {
+  display: flex;
+  gap: 0.18in;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 0.5in;
+}
+.cover .pill {
+  border: 1.5px solid rgba(255,255,255,0.35);
+  border-radius: 999px;
+  padding: 0.08in 0.22in;
+  font-size: 10.5pt;
+  color: #e2e8f0;
+}
+.cover .frame {
+  border: 2px solid var(--c-gold);
+  border-radius: 14px;
+  padding: 0.4in 0.6in;
+}
+.cover .foot {
+  margin-top: 0.5in;
+  font-size: 10pt;
+  color: #94a3b8;
+}
+
+/* ---------- TOC ---------- */
+
+.toc h2 { font-size: 22pt; margin: 0 0 0.1in 0; }
+.toc .lead { color: var(--ink-soft); font-size: 11pt; margin-bottom: 0.25in; }
+.toc-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.14in 0.05in;
+  border-bottom: 1px solid var(--line);
+}
+.toc-section .name { font-size: 13pt; font-weight: 700; display:flex; align-items:center; gap:0.12in;}
+.toc-section .chip {
+  width: 0.22in; height: 0.22in;
+  border-radius: 5px;
+  display: inline-block;
+}
+.toc-section .count { font-size: 11pt; color: var(--ink-soft); }
+
+/* ---------- Answer key ---------- */
+
+.ak-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.05in 0.4in;
+}
+.ak-entry {
+  font-size: 10.5pt;
+  padding: 0.06in 0;
+  border-bottom: 1px dotted var(--line);
+}
+.ak-entry b { color: var(--cat-color, var(--ink)); }
