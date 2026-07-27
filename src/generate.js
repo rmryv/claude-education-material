@@ -3,8 +3,8 @@
 const fs = require('fs');
 const path = require('path');
 
-const { documentHtml, resetPageCounter, CATEGORIES } = require('./lib/page');
-const { coverPage, tocPage, answerKeyPages, dividerPage } = require('./templates/misc');
+const { documentHtml, resetPageCounter, CATEGORIES, PRODUCT_TITLE } = require('./lib/page');
+const { coverPage, tocPage, certificatePage, answerKeyPages, dividerPage } = require('./templates/misc');
 const phonicsT = require('./templates/phonics');
 const sightT = require('./templates/sight');
 const grammarT = require('./templates/grammar');
@@ -244,7 +244,7 @@ function main() {
   let totalPages = 0;
   built.forEach((s) => {
     totalPages += s.result.pages.length;
-    writeDoc(`${s.slug}.html`, `${CATEGORIES[s.key].label} — 1st Grade English Mega Workbook`, s.result.pages);
+    writeDoc(`${s.slug}.html`, `${CATEGORIES[s.key].label} — ${PRODUCT_TITLE}`, s.result.pages);
     console.log(`${s.label}: ${s.result.pages.length} worksheet pages, ${s.result.answers.length} answer-key entries`);
   });
 
@@ -257,22 +257,28 @@ function main() {
       answerPages.push(...answerKeyPages({ sectionTitle: s.label, entries: s.result.answers }));
     }
   });
-  writeDoc('answer-key.html', 'Answer Key — 1st Grade English Mega Workbook', answerPages);
+  writeDoc('answer-key.html', `Answer Key — ${PRODUCT_TITLE}`, answerPages);
   console.log(`Answer Key: ${answerPages.length} pages`);
+
+  // Certificate of completion (standalone + folded into the master doc)
+  const certificate = certificatePage();
+  writeDoc('certificate.html', `Certificate of Completion — ${PRODUCT_TITLE}`, [certificate]);
+  console.log('Certificate of Completion: 1 page');
 
   // Cover + TOC
   const tocSections = built.map((s) => ({ label: s.label, color: CATEGORIES[s.key].color, count: s.result.pages.length }));
   tocSections.push({ label: 'Answer Key', color: CATEGORIES.answers.color, count: answerPages.length });
+  tocSections.push({ label: 'Certificate of Completion', color: CATEGORIES.phonics.color, count: 1 });
 
   const cover = coverPage({
-    title: '1st Grade English Mega Workbook',
+    title: PRODUCT_TITLE,
     subtitle: 'Phonics · Sight Words · Grammar · Reading Comprehension · Vocabulary · Writing',
     pageCount: totalPages,
     categories: sections.map((s) => s.label),
   });
-  const toc = tocPage({ sections: tocSections, note: 'This workbook is organized into six skill-building sections, plus a full answer key. Print the whole book, or just the sections you need.' });
+  const toc = tocPage({ sections: tocSections, note: "Ziggy and Twinkle split this mission into six skill-building sections, plus a full answer key and a certificate for the end. Print the whole book, or just the missions you need." });
 
-  // Master document: cover, toc, then each section (with a divider) in order, then answer key
+  // Master document: cover, toc, then each section (with a divider) in order, then answer key, then certificate
   resetPageCounter('master');
   const masterPages = [cover, toc];
   built.forEach((s, i) => {
@@ -280,10 +286,11 @@ function main() {
     masterPages.push(...s.result.pages);
   });
   masterPages.push(...answerPages);
-  writeDoc('00-master.html', '1st Grade English Mega Workbook', masterPages);
+  masterPages.push(certificate);
+  writeDoc('00-master.html', PRODUCT_TITLE, masterPages);
 
   console.log(`\nTOTAL worksheet pages: ${totalPages}`);
-  console.log(`TOTAL document pages (incl. cover/TOC/dividers/answer key): ${masterPages.length}`);
+  console.log(`TOTAL document pages (incl. cover/TOC/dividers/answer key/certificate): ${masterPages.length}`);
 }
 
 main();

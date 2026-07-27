@@ -24,6 +24,7 @@ const QA_SAMPLES = [
   { file: 'vocabulary.html', index: 0, name: 'vocab-01' },
   { file: 'writing.html', index: 8, name: 'writing-09' },
   { file: 'answer-key.html', index: 1, name: 'answer-key-01' },
+  { file: 'certificate.html', index: 0, name: 'certificate' },
 ];
 
 async function main() {
@@ -38,6 +39,7 @@ async function main() {
     const out = path.join(PDF_DIR, outName);
     const t0 = Date.now();
     await page.goto('file://' + src, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
     await page.pdf({
       path: out,
       width: '8.5in',
@@ -53,6 +55,7 @@ async function main() {
   for (const sample of QA_SAMPLES) {
     const src = path.join(HTML_DIR, sample.file);
     await page.goto('file://' + src, { waitUntil: 'load' });
+    await page.evaluate(() => document.fonts.ready);
     const locator = page.locator('.page').nth(sample.index);
     const count = await page.locator('.page').count();
     if (sample.index >= count) {

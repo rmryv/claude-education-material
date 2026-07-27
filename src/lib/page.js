@@ -2,21 +2,29 @@
 
 const fs = require('fs');
 const path = require('path');
+const { ziggyAndTwinkle } = require('../assets/mascots');
 
 const STYLES_CSS = fs.readFileSync(path.join(__dirname, 'styles.css'), 'utf8');
 
+const FONTS_DIR = path.join(__dirname, '..', 'fonts');
+// Rewrite relative font URLs to absolute file:// paths since this CSS gets
+// inlined into HTML files that live in a different directory (build/html/).
+const FONTS_CSS = fs.readFileSync(path.join(FONTS_DIR, 'fonts.css'), 'utf8')
+  .replace(/url\('([^']+)'\)/g, (m, p1) => `url('file://${path.join(FONTS_DIR, p1)}')`);
+
 const CATEGORIES = {
-  phonics: { label: 'Phonics', color: '#2f6fed', bg: '#eaf1ff' },
-  sight: { label: 'Sight Words', color: '#8b5cf6', bg: '#f3edff' },
-  grammar: { label: 'Grammar', color: '#16a34a', bg: '#e9f9ee' },
-  reading: { label: 'Reading Comprehension', color: '#ea580c', bg: '#fff1e6' },
-  vocab: { label: 'Vocabulary & Word Skills', color: '#0d9488', bg: '#e6f7f5' },
-  writing: { label: 'Writing', color: '#db2777', bg: '#fdeaf3' },
-  answers: { label: 'Answer Key', color: '#475569', bg: '#eef1f5' },
+  phonics: { label: 'Phonics', color: '#7C3AED', bg: '#F1EBFF' },
+  sight: { label: 'Sight Words', color: '#A78BFA', bg: '#FBF0FF' },
+  grammar: { label: 'Grammar', color: '#0FBFAE', bg: '#E6FBF8' },
+  reading: { label: 'Reading Comprehension', color: '#FF3EA5', bg: '#FFEAF5' },
+  vocab: { label: 'Vocabulary & Word Skills', color: '#4C6FFF', bg: '#EAF0FF' },
+  writing: { label: 'Writing', color: '#F43F5E', bg: '#FFE9EE' },
+  answers: { label: 'Answer Key', color: '#4A4470', bg: '#EDEBF5' },
 };
 
-const BRAND = 'BrightPath Learning';
-const PRODUCT_TITLE = '1st Grade English Mega Workbook';
+const BRAND = 'Rocket Squad Learning Lab';
+const PRODUCT_TITLE = "Ziggy's 1st Grade English Mission Pack";
+const MASCOT_SVG = ziggyAndTwinkle();
 
 function esc(str) {
   return String(str).replace(/[&<>"']/g, (c) => ({
@@ -39,11 +47,12 @@ function worksheetPage(opts) {
   const cat = CATEGORIES[opts.category] || { label: '', color: '#111', bg: '#eee' };
   const n = nextPageNum(opts.category);
   const instructionsHtml = opts.instructions
-    ? `<div class="ws-instructions"><span class="icon">✏️</span>${opts.instructions}</div>`
+    ? `<div class="ws-instructions"><span class="from-mascot">Ziggy says:</span> ${opts.instructions}</div>`
     : '';
   return `
   <section class="page" style="--cat-color:${cat.color}; --cat-bg:${cat.bg};">
     <div class="ws-header">
+      <div class="mascot-badge">${MASCOT_SVG}</div>
       <div>
         <div class="ws-brand">${esc(BRAND)}</div>
         <div class="ws-category-tag">${esc(cat.label)}</div>
@@ -77,7 +86,7 @@ function documentHtml(title, bodyPagesHtml) {
 <head>
 <meta charset="utf-8"/>
 <title>${esc(title)}</title>
-<style>${STYLES_CSS}</style>
+<style>${FONTS_CSS}\n${STYLES_CSS}</style>
 </head>
 <body>
 ${bodyPagesHtml.join('\n')}
@@ -86,7 +95,7 @@ ${bodyPagesHtml.join('\n')}
 }
 
 module.exports = {
-  CATEGORIES, BRAND, PRODUCT_TITLE,
+  CATEGORIES, BRAND, PRODUCT_TITLE, MASCOT_SVG,
   esc, worksheetPage, rawPage, documentHtml,
   resetPageCounter, nextPageNum,
 };
