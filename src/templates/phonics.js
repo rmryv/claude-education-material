@@ -6,9 +6,9 @@ function wordGrid(words, opts) {
   const cols = opts.cols || 3;
   const circle = !!opts.circleable;
   return `<div class="grid grid-${cols}" style="margin-top:0.15in;">${words.map((w) => `
-    <div class="card" style="text-align:center;">
+    <div class="card" style="text-align:center;display:flex;align-items:center;justify-content:center;gap:0.12in;">
       <span style="font-size:15pt;font-weight:700;">${esc(w)}</span>
-      ${circle ? '<div class="small-note">circle if yes</div>' : ''}
+      ${circle ? '<span class="ring"></span>' : ''}
     </div>`).join('')}</div>`;
 }
 

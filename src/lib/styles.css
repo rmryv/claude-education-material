@@ -236,6 +236,15 @@ html, body {
   padding: 0.14in;
 }
 
+.ring {
+  display: inline-block;
+  width: 0.28in;
+  height: 0.28in;
+  border-radius: 50%;
+  border: 2.5px solid var(--ink-soft);
+  flex: none;
+}
+
 .badge-list { list-style: none; margin: 0; padding: 0; }
 .badge-list li {
   padding: 0.08in 0.1in;
@@ -245,6 +254,13 @@ html, body {
 .badge-list li:last-child { border-bottom: none; }
 
 .choice-row { display: flex; align-items: center; gap: 0.1in; margin: 0.08in 0; font-size: 12pt; }
+.choice-word {
+  display: inline-block;
+  font-size: 13pt;
+  font-weight: 700;
+  padding: 0.02in 0.05in;
+  margin-right: 0.4in;
+}
 .choice-bubble {
   width: 0.2in; height: 0.2in;
   border: 1.5px solid var(--ink);

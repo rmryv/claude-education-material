@@ -27,8 +27,8 @@ function circleChoiceSheet({ topic, subtitle, instructions, items }) {
     <div class="q-block">
       <span class="q-num">${i + 1}</span>
       <span class="q-text">${esc(it.sentence)}</span>
-      <div style="margin-left:0.32in;margin-top:0.05in;">
-        ${it.choices.map((c) => `<span class="choice-row"><span class="choice-bubble"></span>${esc(c)}</span>&nbsp;&nbsp;&nbsp;`).join('')}
+      <div style="margin-left:0.32in;margin-top:0.06in;">
+        ${it.choices.map((c) => `<span class="choice-word">${esc(c)}</span>`).join('')}
       </div>
     </div>`).join('');
   return worksheetPage({

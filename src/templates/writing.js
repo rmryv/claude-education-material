@@ -20,7 +20,7 @@ function sentenceBuilderSheet({ setLabel, bank, prompts }) {
 
 function writingPromptSheet({ prompt, starter }) {
   const body = `
-    <div class="card" style="text-align:center;padding:0.35in;margin-bottom:0.18in;border:2px dashed var(--line);">
+    <div class="card" style="text-align:center;height:3.3in;margin-bottom:0.18in;border:2px dashed var(--line);display:flex;align-items:center;justify-content:center;">
       <span class="small-note">draw a picture here</span>
     </div>
     <p style="font-size:12.5pt;font-weight:700;">${esc(prompt)}</p>
