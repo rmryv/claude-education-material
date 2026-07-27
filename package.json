@@ -1,0 +1,18 @@
+{
+  "name": "hostel-rasoi-kdp-cookbooks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Hostel Rasoi appliance-specific KDP cookbook series (air fryer, kettle, steamer, microwave, working bachelors) generated from HTML/CSS templates and rendered with Playwright.",
+  "scripts": {
+    "generate": "node src/generate.js",
+    "render": "node src/render.js",
+    "build": "npm run generate && npm run render",
+    "validate": "node src/validate-recipes.js",
+    "design-lab:generate": "node design-lab/generate.js",
+    "design-lab:render": "node design-lab/render-pdf.js",
+    "design-lab:build": "npm run design-lab:generate && npm run design-lab:render"
+  },
+  "devDependencies": {
+    "playwright": "^1.56.1"
+  }
+}
