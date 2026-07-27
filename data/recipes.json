@@ -1,0 +1,622 @@
+[
+  {
+    "id": "kanda-poha",
+    "title": "Kanda Poha (Onion Poha)",
+    "description": "Classic flattened-rice breakfast with onion, peanuts and a squeeze of lemon — ready before your chai gets cold.",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 10,
+    "totalTimeMinutes": 20,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["induction", "kettle"],
+    "tags": ["breakfast", "rice", "classic", "quick"],
+    "hostelWhy": "One pan, one burner, and poha keeps well in a tin in your trunk — no fridge needed for the flakes themselves.",
+    "ingredients": [
+      { "item": "thick poha (flattened rice)", "quantity": "1.5 cups" },
+      { "item": "onion", "quantity": "1 medium, finely chopped" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "raw peanuts", "quantity": "2 tbsp" },
+      { "item": "mustard seeds", "quantity": "1/2 tsp" },
+      { "item": "curry leaves", "quantity": "6-8 (skip if unavailable)" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "1.5 tsp" },
+      { "item": "lemon", "quantity": "1/2, juiced" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "fresh coriander", "quantity": "1 tbsp chopped (optional)" }
+    ],
+    "steps": [
+      "Rinse poha in a sieve under running water for 20-30 seconds until soft; drain fully and set aside — do not soak, it turns mushy.",
+      "On induction, heat oil on medium in a pan. Add mustard seeds; once they splutter, add peanuts and curry leaves and stir for 30 seconds.",
+      "Add onion and green chilli; sauté on medium for 3-4 minutes until the onion turns soft and light gold.",
+      "Add turmeric and salt, stir, then add the drained poha. Toss gently on low heat for 2-3 minutes until warmed through and evenly yellow.",
+      "Turn off the heat, squeeze lemon juice over the top, scatter coriander, and serve hot."
+    ],
+    "healthyNotes": [
+      "Poha is light and easy to digest, and roasting your own peanuts skips the deep-fried sev topping.",
+      "Only 1.5 tsp oil for two plates keeps it light without tasting dry."
+    ],
+    "hostelTips": [
+      "Rinse, don't soak — mushy poha is the number one hostel mistake.",
+      "The pan cleans up in seconds since nothing sticks; wipe it while still warm."
+    ],
+    "variations": [
+      "Add boiled potato cubes for a heartier batata-poha.",
+      "Stir in grated carrot or peas for extra veg if the mess counter has spares."
+    ]
+  },
+  {
+    "id": "masala-vegetable-oats",
+    "title": "Masala Vegetable Oats",
+    "description": "One-pan savoury oats loaded with vegetables — a filling breakfast or light dinner in one bowl.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 12,
+    "totalTimeMinutes": 20,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["induction", "kettle"],
+    "tags": ["breakfast", "dinner", "oats", "one-pan", "high-fibre"],
+    "hostelWhy": "Cooks in one pan on a single burner, and kettle-hot water saves induction time; every mess counter has oats and mixed veg.",
+    "ingredients": [
+      { "item": "rolled oats", "quantity": "3/4 cup" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "tomato", "quantity": "1 small, chopped" },
+      { "item": "mixed vegetables (carrot, beans, peas)", "quantity": "1/2 cup, finely chopped" },
+      { "item": "ginger-garlic paste", "quantity": "1/2 tsp (or grated ginger)" },
+      { "item": "mustard or cumin seeds", "quantity": "1/2 tsp" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "red chilli powder", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "1 tsp" },
+      { "item": "hot water (from kettle)", "quantity": "1.5 cups" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "coriander leaves", "quantity": "for garnish (optional)" }
+    ],
+    "steps": [
+      "Boil 1.5 cups water in the kettle and keep it ready — this saves induction time later.",
+      "Dry roast oats in a pan on medium for 2 minutes until lightly toasty; remove and set aside.",
+      "In the same pan, heat oil on medium; add mustard seeds, then onion and ginger-garlic paste. Sauté 2 minutes until the onion softens.",
+      "Add mixed vegetables and tomato; cook 3-4 minutes on medium until the vegetables are just tender.",
+      "Stir in turmeric, chilli powder and salt, then add the roasted oats and the hot kettle water. Simmer on low for 3-4 minutes, stirring, until the oats turn soft and creamy.",
+      "Garnish with coriander and serve warm."
+    ],
+    "healthyNotes": [
+      "High in fibre, low in oil, and packed with vegetables in every bite.",
+      "Roasting the oats first keeps the texture pleasant instead of gluey."
+    ],
+    "hostelTips": [
+      "Use whatever vegetables are on the mess counter that day — this recipe forgives substitutions.",
+      "Rinse the pan right after cooking; oats harden fast once cool."
+    ],
+    "variations": [
+      "Top with a fried or boiled egg for extra protein (makes it non-veg).",
+      "Add a spoon of grated cheese at the end for a richer version."
+    ]
+  },
+  {
+    "id": "microwave-rava-upma",
+    "title": "Microwave Rava Upma",
+    "description": "Semolina upma cooked entirely in a microwave-safe bowl — no stovetop needed at all.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 10,
+    "totalTimeMinutes": 18,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["microwave", "kettle"],
+    "tags": ["breakfast", "microwave", "rava", "quick"],
+    "hostelWhy": "Perfect for rooms with only a microwave — no induction plate or gas burner required at all.",
+    "ingredients": [
+      { "item": "rava (semolina)", "quantity": "1/2 cup" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "green peas or mixed veg", "quantity": "1/4 cup" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "mustard seeds", "quantity": "1/2 tsp" },
+      { "item": "oil", "quantity": "1.5 tsp" },
+      { "item": "hot water (from kettle)", "quantity": "1.25 cups" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "lemon juice", "quantity": "1 tsp (optional)" }
+    ],
+    "steps": [
+      "In a large microwave-safe bowl, add rava and oil; microwave uncovered on high for 2 minutes, stirring halfway, until lightly toasted and fragrant.",
+      "Boil water in the kettle while the rava toasts.",
+      "Add mustard seeds, onion, green chilli and peas to the toasted rava; microwave on high for 2 minutes to soften the onion.",
+      "Carefully pour in the hot kettle water and salt, stir well, and microwave loosely covered on high for 3-4 minutes.",
+      "Rest for 2 minutes, fluff with a fork, squeeze over lemon juice if using, and serve hot."
+    ],
+    "healthyNotes": [
+      "Steam-style microwave cooking uses less oil than pan-frying.",
+      "Adding peas or mixed veg boosts fibre and vitamins in a simple breakfast."
+    ],
+    "hostelTips": [
+      "Use a bowl at least double the volume of the batter — rava upma bubbles up while cooking.",
+      "Stir halfway through each microwave step so it cooks evenly and doesn't clump."
+    ],
+    "variations": [
+      "Swap rava for roasted vermicelli (semiya) for an upma with a different texture."
+    ]
+  },
+  {
+    "id": "quick-dal-tadka",
+    "title": "Quick Dal Tadka",
+    "description": "Comforting yellow dal finished with a hot ghee-cumin tadka — the taste of home in one pot.",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 20,
+    "totalTimeMinutes": 25,
+    "difficulty": "Medium",
+    "veg": true,
+    "equipment": ["kettle", "induction"],
+    "tags": ["lunch", "dinner", "dal", "protein", "one-pot"],
+    "hostelWhy": "Boiling the water in the kettle first cuts the induction cooking time nearly in half.",
+    "ingredients": [
+      { "item": "split yellow moong or toor dal", "quantity": "1/2 cup" },
+      { "item": "hot water (from kettle)", "quantity": "2 cups" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "tomato", "quantity": "1 small, chopped" },
+      { "item": "ghee or oil", "quantity": "1 tsp" },
+      { "item": "cumin seeds", "quantity": "1/2 tsp" },
+      { "item": "garlic", "quantity": "2 cloves, sliced (or 1/2 tsp paste)" },
+      { "item": "dried red chilli", "quantity": "1 (optional)" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "coriander leaves", "quantity": "for garnish" }
+    ],
+    "steps": [
+      "Rinse the dal 2-3 times until the water runs clear.",
+      "Boil 2 cups water in the kettle.",
+      "In a pot on induction, add the rinsed dal, turmeric, tomato and the hot kettle water. Simmer on medium-low for 15-18 minutes, stirring occasionally, until the dal is soft and mushy — mash lightly with the back of a spoon.",
+      "Add salt and adjust the consistency with a splash more hot water if it's too thick.",
+      "In a small pan (or the same pot pushed to one side), heat ghee on medium; add cumin, garlic and dried chilli. Sizzle 30-40 seconds until the garlic turns light gold, then pour this tadka over the simmering dal.",
+      "Stir once, garnish with coriander, and serve hot with rice or roti."
+    ],
+    "healthyNotes": [
+      "Dal is a great plant-protein source; skipping cream keeps this light.",
+      "Only 1 tsp ghee total for two servings — flavour without excess fat."
+    ],
+    "hostelTips": [
+      "Rinsing the dal well removes starch that causes boil-overs — keep an eye on the pot in the first few minutes anyway.",
+      "Leftover dal thickens in the fridge; loosen with hot water when reheating."
+    ],
+    "variations": [
+      "Stir in a handful of spinach in the last 5 minutes for extra iron and greens."
+    ]
+  },
+  {
+    "id": "jeera-peas-rice",
+    "title": "Jeera Peas Rice",
+    "description": "Simple cumin-tempered rice with green peas — the easiest one-pot side for any sabzi.",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "totalTimeMinutes": 25,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["induction", "kettle"],
+    "tags": ["lunch", "dinner", "rice", "one-pot"],
+    "hostelWhy": "One pot, and pre-soaked rice cooks faster on a thin induction pan — peas add colour and protein without extra shopping.",
+    "ingredients": [
+      { "item": "basmati or any rice", "quantity": "3/4 cup, rinsed and soaked 15 minutes" },
+      { "item": "green peas (fresh or frozen)", "quantity": "1/3 cup" },
+      { "item": "cumin seeds", "quantity": "1 tsp" },
+      { "item": "ghee or oil", "quantity": "1.5 tsp" },
+      { "item": "bay leaf", "quantity": "1 (optional)" },
+      { "item": "hot water (from kettle)", "quantity": "1.5 cups" },
+      { "item": "salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      "Rinse the rice until the water runs clear, then soak for 15 minutes; drain.",
+      "Boil 1.5 cups water in the kettle.",
+      "On induction, heat ghee in a pot on medium; add cumin seeds and bay leaf, and let them sizzle 20 seconds.",
+      "Add peas and drained rice, and stir gently for 1 minute to coat in ghee.",
+      "Pour in the hot kettle water and salt, bring to a boil, then cover and simmer on low for 10-12 minutes until the rice is tender and the water is absorbed.",
+      "Turn off heat and rest, covered, for 5 minutes before fluffing with a fork."
+    ],
+    "healthyNotes": [
+      "Peas add plant protein and fibre to plain rice.",
+      "Light on ghee — the flavour comes from whole cumin, not extra fat."
+    ],
+    "hostelTips": [
+      "Soaking the rice first shortens cooking time and saves induction electricity.",
+      "Don't lift the lid while it simmers — the trapped steam is what cooks the rice evenly."
+    ],
+    "variations": [
+      "Add a pinch of grated carrot or corn kernels for more colour and crunch."
+    ]
+  },
+  {
+    "id": "egg-bhurji",
+    "title": "Egg Bhurji",
+    "description": "Spiced scrambled eggs with onion and tomato — a fast, high-protein hostel staple.",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 10,
+    "totalTimeMinutes": 15,
+    "difficulty": "Easy",
+    "veg": false,
+    "equipment": ["induction"],
+    "tags": ["breakfast", "dinner", "egg", "protein", "quick", "non-veg"],
+    "hostelWhy": "Ready in one pan in under 15 minutes flat — ideal after a long day of lectures.",
+    "ingredients": [
+      { "item": "eggs", "quantity": "3" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "tomato", "quantity": "1 small, finely chopped" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "red chilli powder", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "1 tsp" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "coriander leaves", "quantity": "chopped (optional)" }
+    ],
+    "steps": [
+      "Crack the eggs into a bowl, add a pinch of salt, and whisk lightly with a fork.",
+      "On induction, heat oil in a pan on medium; add onion and green chilli, and sauté 2-3 minutes until soft.",
+      "Add tomato, turmeric and chilli powder; cook 2 minutes until the tomato softens slightly.",
+      "Pour in the whisked eggs and reduce heat to low. Stir continuously with a spatula, breaking up the curds, for 2-3 minutes until just set but still moist.",
+      "Remove from heat immediately — the eggs keep cooking in the pan's residual heat. Garnish with coriander and serve with toast or roti."
+    ],
+    "healthyNotes": [
+      "Eggs are a complete protein; minimal oil keeps this dish light.",
+      "Loaded with onion and tomato instead of extra butter for flavour."
+    ],
+    "hostelTips": [
+      "Take the pan off the heat a touch before the eggs look fully done — carryover heat finishes the job without turning them rubbery.",
+      "Wipe the pan while it's warm; egg residue hardens fast once cold."
+    ],
+    "variations": [
+      "Swap the eggs for crumbled paneer to make a fully vegetarian Paneer Bhurji."
+    ]
+  },
+  {
+    "id": "microwave-batata-bhaji",
+    "title": "Microwave Batata Bhaji",
+    "description": "Soft, spiced potato-onion bhaji made almost entirely in the microwave — no induction needed.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 12,
+    "totalTimeMinutes": 20,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["microwave", "kettle"],
+    "tags": ["breakfast", "snack", "potato", "microwave", "light"],
+    "hostelWhy": "Uses kettle-boiled potatoes and a microwave tempering, so it works even in a room with only a microwave.",
+    "ingredients": [
+      { "item": "potato", "quantity": "2 medium, peeled and cubed" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "mustard seeds", "quantity": "1/2 tsp" },
+      { "item": "curry leaves", "quantity": "5-6 (optional)" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "oil", "quantity": "1.5 tsp" },
+      { "item": "hot water (from kettle)", "quantity": "enough to cover the potatoes" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "lemon juice", "quantity": "1 tsp" }
+    ],
+    "steps": [
+      "Place the potato cubes in a heatproof bowl, cover with hot kettle water, and let sit for 12-15 minutes until fork-tender (top up with more hot water once if needed). Drain.",
+      "In a microwave-safe bowl, add oil, mustard seeds, onion, curry leaves and green chilli. Microwave on high for 90 seconds until the onion softens and the mustard seeds stop spluttering.",
+      "Add the drained potatoes, turmeric and salt to the bowl; toss gently to coat.",
+      "Microwave on high for 2 minutes, stirring once halfway, until everything is warmed through.",
+      "Squeeze lemon juice over the top, mix, and serve as is or with bread."
+    ],
+    "healthyNotes": [
+      "Boiling instead of frying keeps the potatoes light and easy on the stomach.",
+      "A single onion and minimal oil keep this a light, not heavy, potato dish."
+    ],
+    "hostelTips": [
+      "If your kettle can be used for open-lid boiling, cooking the potato cubes directly in it saves a step — just watch that it doesn't run dry.",
+      "Great cold the next day as a quick sandwich filling."
+    ],
+    "variations": [
+      "Add a handful of roasted peanuts for crunch."
+    ]
+  },
+  {
+    "id": "air-fryer-paneer-tikka",
+    "title": "Air Fryer Paneer Tikka",
+    "description": "Smoky, spiced paneer cubes air-fried to a light char — no deep frying, no tandoor needed.",
+    "servings": 2,
+    "prepTimeMinutes": 15,
+    "cookTimeMinutes": 12,
+    "totalTimeMinutes": 27,
+    "difficulty": "Medium",
+    "veg": true,
+    "equipment": ["air-fryer"],
+    "tags": ["snack", "paneer", "air-fryer", "protein", "evening"],
+    "hostelWhy": "Air-frying gives that tandoori-style char with almost no oil and no stovetop mess to clean up.",
+    "ingredients": [
+      { "item": "paneer", "quantity": "200g, cubed" },
+      { "item": "thick curd (yogurt)", "quantity": "3 tbsp" },
+      { "item": "capsicum", "quantity": "1/2, cubed" },
+      { "item": "onion", "quantity": "1/2, cubed with petals separated" },
+      { "item": "ginger-garlic paste", "quantity": "1/2 tsp" },
+      { "item": "red chilli powder", "quantity": "1/2 tsp" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "garam masala", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "1 tsp" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "lemon juice", "quantity": "1/2 tsp" }
+    ],
+    "steps": [
+      "In a bowl, mix curd, ginger-garlic paste, chilli powder, turmeric, garam masala, oil, salt and lemon juice into a smooth marinade.",
+      "Add paneer, capsicum and onion to the marinade; toss gently to coat and rest for 15 minutes (longer if you have fridge access).",
+      "Arrange the marinated pieces in the air fryer basket in a single layer, leaving small gaps for air to circulate.",
+      "Air-fry at 180°C for 10-12 minutes, shaking or flipping halfway, until the edges are lightly charred.",
+      "Serve hot with a squeeze of lemon and sliced onions on the side."
+    ],
+    "healthyNotes": [
+      "Air-frying uses a fraction of the oil deep-frying would need, while still giving a charred, tandoori-like finish.",
+      "Paneer and curd both add protein and calcium to this snack."
+    ],
+    "hostelTips": [
+      "No skewers needed — loose cubes in the basket work fine, just shake halfway for even cooking.",
+      "No air fryer? Pan-sear the marinated cubes on induction in a lightly oiled pan on medium-high, turning often, for a stovetop version."
+    ],
+    "variations": [
+      "Swap paneer for parboiled potato cubes for an Air Fryer Aloo Tikka version."
+    ]
+  },
+  {
+    "id": "sprouts-chaat",
+    "title": "Sprouts Chaat",
+    "description": "Zesty no-cook sprouts salad with onion, tomato and tangy masala — ready in five minutes.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 0,
+    "totalTimeMinutes": 8,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["no-cook"],
+    "tags": ["snack", "no-cook", "sprouts", "protein", "light"],
+    "hostelWhy": "Zero flame, zero pan — just a bowl and a spoon, perfect for a quick protein hit between classes.",
+    "ingredients": [
+      { "item": "mixed sprouts (moong/chana)", "quantity": "1.5 cups, ready-sprouted or store-bought" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "tomato", "quantity": "1 small, finely chopped" },
+      { "item": "cucumber", "quantity": "1/2, finely chopped" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "chaat masala", "quantity": "1/2 tsp" },
+      { "item": "lemon juice", "quantity": "1 tbsp" },
+      { "item": "roasted peanuts", "quantity": "2 tbsp (optional)" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "coriander leaves", "quantity": "chopped" }
+    ],
+    "steps": [
+      "If the sprouts aren't pre-cooked, rinse them well under running water — most store-bought sprouts are ready to eat raw.",
+      "In a large bowl, combine the sprouts, onion, tomato, cucumber and green chilli.",
+      "Sprinkle chaat masala and salt over the top, then squeeze lemon juice over everything.",
+      "Toss well, top with roasted peanuts and coriander, and serve immediately."
+    ],
+    "healthyNotes": [
+      "Sprouts are packed with plant protein and fibre with zero added oil.",
+      "Raw vegetables keep vitamins intact since nothing is cooked."
+    ],
+    "hostelTips": [
+      "Keep the sprouts and chopped veg separate until just before eating so it doesn't go soggy if you're prepping ahead.",
+      "Carry chaat masala and a lemon wedge in a small pouch — this becomes a make-anywhere snack, even in the library."
+    ],
+    "variations": [
+      "Add boiled potato cubes for a heartier ragda-style chaat.",
+      "Stir in a spoon of curd for a creamier version."
+    ]
+  },
+  {
+    "id": "besan-chilla",
+    "title": "Besan Chilla",
+    "description": "Savoury gram-flour pancakes spiced with onion and chilli — a protein-rich vegetarian breakfast.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 12,
+    "totalTimeMinutes": 20,
+    "difficulty": "Medium",
+    "veg": true,
+    "equipment": ["induction"],
+    "tags": ["breakfast", "besan", "protein", "pancake"],
+    "hostelWhy": "One bowl of batter, one tawa or flat pan, and no eggs needed — a solid vegetarian protein option.",
+    "ingredients": [
+      { "item": "besan (gram flour)", "quantity": "1 cup" },
+      { "item": "water", "quantity": "about 3/4 cup, adjust for consistency" },
+      { "item": "onion", "quantity": "1 small, finely chopped" },
+      { "item": "tomato", "quantity": "1 small, finely chopped" },
+      { "item": "green chilli", "quantity": "1, finely chopped (optional)" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "red chilli powder", "quantity": "1/4 tsp" },
+      { "item": "ajwain or cumin seeds", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "2 tsp, divided, for cooking" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "coriander leaves", "quantity": "chopped" }
+    ],
+    "steps": [
+      "In a bowl, whisk besan with water gradually to make a smooth, lump-free batter of pourable, dosa-like consistency.",
+      "Stir in onion, tomato, green chilli, turmeric, chilli powder, ajwain, salt and coriander.",
+      "Heat a tawa or flat pan on induction on medium; grease lightly with a few drops of oil.",
+      "Pour a ladle of batter and spread into a thin circle with the back of the ladle. Drizzle 1/4 tsp oil around the edges.",
+      "Cook 2-3 minutes until the base turns golden and the edges lift, then flip and cook 1-2 minutes on the other side.",
+      "Repeat for the remaining batter, adjusting the heat between chillas so the pan doesn't overheat."
+    ],
+    "healthyNotes": [
+      "Besan is high in protein and fibre compared to plain maida-based snacks.",
+      "Minimal oil since it's pan-cooked, not deep-fried."
+    ],
+    "hostelTips": [
+      "If the batter thickens while resting, loosen it with a splash of water before the next chilla.",
+      "Keep the pan on medium, not high — besan burns quickly on high heat."
+    ],
+    "variations": [
+      "Add grated carrot or finely chopped spinach to the batter for extra veg.",
+      "Fold in a spoon of grated paneer before folding the chilla for a stuffed version."
+    ]
+  },
+  {
+    "id": "one-pot-khichdi",
+    "title": "One-Pot Moong Dal Khichdi",
+    "description": "Comforting rice-and-dal one-pot meal — the ultimate low-effort, high-comfort hostel dinner.",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 20,
+    "totalTimeMinutes": 30,
+    "difficulty": "Medium",
+    "veg": true,
+    "equipment": ["induction", "kettle"],
+    "tags": ["dinner", "khichdi", "one-pot", "comfort", "protein"],
+    "hostelWhy": "Everything cooks in a single pot, and kettle-hot water shaves several minutes off the induction simmer.",
+    "ingredients": [
+      { "item": "rice", "quantity": "1/2 cup, rinsed" },
+      { "item": "split yellow moong dal", "quantity": "1/4 cup, rinsed" },
+      { "item": "mixed vegetables (carrot, beans, peas)", "quantity": "1/2 cup, chopped" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "cumin seeds", "quantity": "1/2 tsp" },
+      { "item": "ghee or oil", "quantity": "1.5 tsp" },
+      { "item": "hot water (from kettle)", "quantity": "3 cups" },
+      { "item": "salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      "Rinse the rice and dal together until the water runs mostly clear; drain.",
+      "Boil 3 cups water in the kettle.",
+      "On induction, heat ghee in a pot on medium; add cumin seeds and let them sizzle 20 seconds.",
+      "Add rice, dal, mixed vegetables and turmeric; stir for 1 minute to coat everything in ghee.",
+      "Pour in the hot kettle water and salt, bring to a boil, then cover and simmer on low for 15-18 minutes, stirring once or twice, until the rice and dal turn soft and porridge-like.",
+      "If it thickens too much, stir in a splash more hot water. Serve hot, with a dollop of ghee or curd if you have some."
+    ],
+    "healthyNotes": [
+      "Combining rice and dal makes a more complete protein than rice alone.",
+      "Loaded with vegetables in a single bowl — an easy way to hit your veg quota for the day."
+    ],
+    "hostelTips": [
+      "Stir occasionally near the end — khichdi thickens fast and can catch at the bottom of a thin induction pot.",
+      "Leftovers thicken in the fridge; loosen with hot water or milk when reheating."
+    ],
+    "variations": [
+      "Stir in a handful of spinach in the last 5 minutes for extra iron."
+    ]
+  },
+  {
+    "id": "microwave-mug-cake",
+    "title": "Microwave Atta-Oats Mug Cake",
+    "description": "A light, not-too-sweet mug cake made from atta and oats — a five-minute treat with no oven.",
+    "servings": 2,
+    "prepTimeMinutes": 5,
+    "cookTimeMinutes": 3,
+    "totalTimeMinutes": 8,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["microwave"],
+    "tags": ["dessert", "microwave", "mug-cake", "sweet"],
+    "hostelWhy": "No oven, no baking tray — just a mug, a spoon and your microwave for a homely sweet craving.",
+    "ingredients": [
+      { "item": "whole wheat atta", "quantity": "3 tbsp" },
+      { "item": "rolled oats (ground or as-is)", "quantity": "2 tbsp" },
+      { "item": "milk", "quantity": "4 tbsp" },
+      { "item": "jaggery powder or sugar", "quantity": "1.5 tbsp" },
+      { "item": "baking powder", "quantity": "1/4 tsp" },
+      { "item": "oil or ghee", "quantity": "1 tsp" },
+      { "item": "cocoa powder", "quantity": "1/2 tsp (optional)" },
+      { "item": "chopped banana or dry fruits", "quantity": "1 tbsp (optional)" }
+    ],
+    "steps": [
+      "In a large microwave-safe mug, mix atta, oats, jaggery powder, baking powder and cocoa powder (if using) with a spoon.",
+      "Add milk and oil, and stir well into a smooth, thick batter with no dry lumps.",
+      "Fold in chopped banana or dry fruits if using.",
+      "Microwave on high for 90 seconds to 2 minutes, checking at 90 seconds — it's done when a toothpick or knife comes out clean.",
+      "Let it rest for 1 minute in the mug before eating directly with a spoon."
+    ],
+    "healthyNotes": [
+      "Uses whole wheat atta and oats instead of refined maida for more fibre.",
+      "Jaggery adds a hint of mineral-rich sweetness instead of plain refined sugar."
+    ],
+    "hostelTips": [
+      "Use a mug at least twice the height of the batter — it rises while cooking.",
+      "Every microwave differs in power, so start at 90 seconds and add 15-second bursts rather than overcooking in one go."
+    ],
+    "variations": [
+      "Skip the cocoa and add a pinch of cardamom powder for a more traditional Indian-sweet flavour."
+    ]
+  },
+  {
+    "id": "lemon-rice",
+    "title": "South Indian Lemon Rice",
+    "description": "Tangy, tempered rice with peanuts and curry leaves — a bright way to use up leftover rice.",
+    "servings": 2,
+    "prepTimeMinutes": 8,
+    "cookTimeMinutes": 15,
+    "totalTimeMinutes": 23,
+    "difficulty": "Easy",
+    "veg": true,
+    "equipment": ["induction", "kettle"],
+    "tags": ["lunch", "rice", "tangy", "leftover-friendly"],
+    "hostelWhy": "Works brilliantly with leftover mess rice, so most days you barely need to cook anything from scratch.",
+    "ingredients": [
+      { "item": "cooked rice (cooled)", "quantity": "2 cups, freshly cooked or leftover" },
+      { "item": "lemon", "quantity": "1, juiced" },
+      { "item": "raw peanuts", "quantity": "2 tbsp" },
+      { "item": "mustard seeds", "quantity": "1/2 tsp" },
+      { "item": "split urad dal", "quantity": "1/2 tsp (optional, for crunch)" },
+      { "item": "curry leaves", "quantity": "8-10" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "green chilli", "quantity": "1, slit (optional)" },
+      { "item": "oil", "quantity": "1.5 tsp" },
+      { "item": "salt", "quantity": "to taste" }
+    ],
+    "steps": [
+      "If cooking rice fresh: rinse 3/4 cup rice, boil in 1.5 cups hot kettle water on induction until soft (12-15 minutes), then spread on a plate to cool and separate the grains. If using leftover rice, break up any clumps with your fingers.",
+      "On induction, heat oil in a pan on medium; add mustard seeds, peanuts and urad dal. Sauté 1 minute until the peanuts turn light gold and the mustard seeds stop spluttering.",
+      "Add curry leaves, green chilli and turmeric; stir 20 seconds.",
+      "Add the cooked rice and salt; toss gently on low heat for 2 minutes until the rice is evenly coated and warmed through.",
+      "Turn off the heat, squeeze lemon juice over the rice, and toss once more before serving."
+    ],
+    "healthyNotes": [
+      "A great way to use leftover rice instead of wasting it or reheating it plain.",
+      "Peanuts add protein and healthy fats to an otherwise simple rice dish."
+    ],
+    "hostelTips": [
+      "Cooled, slightly dry rice works best — fresh hot rice turns mushy when tossed.",
+      "Squeeze the lemon only after turning off the heat; direct heat makes it taste bitter."
+    ],
+    "variations": [
+      "Add roasted chana dal (dalia) along with the peanuts for extra crunch."
+    ]
+  },
+  {
+    "id": "veg-sabzi-roll",
+    "title": "Mixed Veg Sabzi Roll",
+    "description": "A simple spiced vegetable sabzi rolled into a wrap — the perfect way to repurpose leftover sabzi and roti.",
+    "servings": 2,
+    "prepTimeMinutes": 10,
+    "cookTimeMinutes": 15,
+    "totalTimeMinutes": 25,
+    "difficulty": "Medium",
+    "veg": true,
+    "equipment": ["induction"],
+    "tags": ["lunch", "dinner", "roll", "leftover-friendly", "wrap"],
+    "hostelWhy": "Turns last night's plain sabzi or extra roti into a fresh-feeling meal, with just a tawa and no waste.",
+    "ingredients": [
+      { "item": "mixed vegetables (potato, capsicum, cabbage, or leftover sabzi)", "quantity": "1.5 cups, chopped" },
+      { "item": "onion", "quantity": "1 small, sliced" },
+      { "item": "roti or chapati", "quantity": "2 (store-bought, mess leftover, or fresh)" },
+      { "item": "cumin seeds", "quantity": "1/2 tsp" },
+      { "item": "turmeric powder", "quantity": "1/4 tsp" },
+      { "item": "red chilli powder", "quantity": "1/4 tsp" },
+      { "item": "oil", "quantity": "1.5 tsp" },
+      { "item": "salt", "quantity": "to taste" },
+      { "item": "lemon juice", "quantity": "1 tsp" },
+      { "item": "coriander leaves or mint chutney", "quantity": "for filling (optional)" }
+    ],
+    "steps": [
+      "If using leftover sabzi, skip to step 3 and just reheat it. If starting fresh, heat oil in a pan on induction on medium; add cumin seeds and sizzle 20 seconds.",
+      "Add onion and mixed vegetables; cook on medium for 8-10 minutes, stirring occasionally, until the vegetables are tender. Stir in turmeric, chilli powder and salt in the last 2 minutes.",
+      "Warm the roti directly on a dry tawa on induction, 20-30 seconds per side, until soft and pliable.",
+      "Lay a roti flat, spoon the warm sabzi along the centre, and add a squeeze of lemon juice and coriander or chutney if using.",
+      "Roll tightly, tucking one end, and slice in half if sharing or eating on the go."
+    ],
+    "healthyNotes": [
+      "Reusing leftover sabzi cuts food waste and keeps portions sensible.",
+      "Wrapped in roti instead of fried maida paratha keeps this lighter."
+    ],
+    "hostelTips": [
+      "This is the perfect place for last night's extra sabzi — just skip straight to reheating and rolling.",
+      "Wrap in foil or paper for a mess-free, on-the-go lunch between classes."
+    ],
+    "variations": [
+      "Add a spoonful of leftover dal or paneer bhurji as an extra filling layer."
+    ]
+  }
+]
